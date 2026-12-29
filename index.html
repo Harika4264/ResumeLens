@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeLens | ATS Resume Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#ats-checker">ATS Checker</a>
+            <a href="#analysis-history">History</a>
+            <a href="#features">Features</a>
+            <a href="analyzer.html">JD Analyzer</a>
+            <a href="interview.html">InterviewReady</a>
+        </div>
+
+        <a href="#ats-checker" class="nav-button">
+            Check ATS Score
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-centered" id="home">
+        <div class="hero-content">
+            <span class="tag">SMART ATS RESUME EVALUATION</span>
+
+            <h1>
+                Is Your Resume<br>
+                <span>Job Ready?</span>
+            </h1>
+
+            <p>
+                Evaluate your resume before applying for jobs.
+                Discover content gaps, improve resume structure
+                and understand your ATS readiness.
+            </p>
+
+            <a href="#ats-checker" class="primary-button">
+                Check My ATS Score →
+            </a>
+
+            <div class="hero-info">
+                <span>✓ PDF Resume Analysis</span>
+                <span>✓ General ATS Evaluation</span>
+                <span>✓ Improvement Suggestions</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATS Checker Section -->
+    <section class="analyzer-section" id="ats-checker">
+
+        <div class="section-heading">
+            <span class="tag">RESUME EVALUATION</span>
+
+            <h2>Check Your ATS Readiness</h2>
+
+            <p>
+                Upload your resume to receive a general ATS readiness
+                evaluation for any job role. No job role selection required.
+            </p>
+        </div>
+
+        <div class="analyzer-container ats-upload-layout">
+            <div class="upload-box">
+                <div class="upload-icon">↑</div>
+
+                <h3>Upload Your Resume</h3>
+                <p>Choose your resume in PDF format</p>
+
+                <input
+                    type="file"
+                    id="atsResumeFile"
+                    accept=".pdf,application/pdf"
+                    style="display:block !important; margin:20px 0; max-width:100%;"
+                >
+
+                <p id="atsFileName">No file selected</p>
+
+                <button
+                    id="atsAnalyzeButton"
+                    class="primary-button"
+                    type="button"
+                >
+                    Check ATS Score →
+                </button>
+            </div>
+        </div>
+
+        <!-- ATS Results -->
+        <div id="atsResults" class="results-section"></div>
+
+    </section>
+
+    <!-- Analysis History -->
+    <section class="features-section" id="analysis-history">
+
+        <div class="section-heading">
+            <span class="tag">YOUR PREVIOUS ANALYSES</span>
+
+            <h2>Resume Analysis History</h2>
+
+            <p>
+                View your previous ATS and job-description-based
+                resume analysis results.
+            </p>
+        </div>
+
+        <div class="analyzer-container">
+            <div id="historyList">
+                <p>Your analysis history will appear here.</p>
+            </div>
+
+            <button
+                id="clearHistoryButton"
+                class="primary-button"
+                type="button"
+                style="margin-top:20px;"
+            >
+                Clear All History
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features-section" id="features">
+
+        <div class="section-heading">
+            <span class="tag">WHY RESUMELENS?</span>
+
+            <h2>More Than Just an ATS Score</h2>
+
+            <p>
+                Understand what your resume is missing
+                and how you can improve it.
+            </p>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">📄</div>
+                <h3>Resume Structure</h3>
+                <p>
+                    Evaluate important resume sections
+                    and content organization.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Fresher-Friendly Evaluation</h3>
+                <p>
+                    Evaluate academic projects, skills,
+                    certifications and achievements.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+                <h3>Smart Suggestions</h3>
+                <p>
+                    Discover missing information and
+                    get practical resume improvement suggestions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- JD Analyzer Promotion -->
+    <section class="features-section">
+        <div class="section-heading">
+            <span class="tag">NEXT STEP</span>
+
+            <h2>Want to Match a Specific Job?</h2>
+
+            <p>
+                Use our separate JD-Based Resume Analyzer
+                to compare your resume against a job description.
+            </p>
+
+            <a href="analyzer.html" class="primary-button">
+                Explore JD-Based Analyzer →
+            </a>
+        </div>
+    </section>
+
+    <!-- InterviewReady Promotion -->
+    <section class="features-section" id="interview-ready">
+
+        <div class="section-heading">
+            <span class="tag">PREPARE FOR YOUR NEXT INTERVIEW</span>
+
+            <h2>Your Resume Is Ready. Are You?</h2>
+
+            <p>
+                Turn your resume into an interview preparation guide.
+                Practice technical, project-based, scenario-based
+                and HR questions based on your actual skills.
+            </p>
+
+            <a href="interview.html" class="primary-button">
+                Explore InterviewReady →
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <p>
+            Smart Resume Evaluation | Built with HTML, CSS and JavaScript
+        </p>
+
+        <p>
+            © 2026 ResumeLens. All rights reserved.
+        </p>
+    </footer>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <!-- ATS Checker JavaScript -->
+    <script src="ats-checker.js?v=14"></script>
+
+</body>
+</html>

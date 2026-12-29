@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeLens | Improvement Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#ats-checker">ATS Checker</a>
+            <a href="index.html#analysis-history">History</a>
+            <a href="analyzer.html">JD Analyzer</a>
+            <a href="interview.html">InterviewReady</a>
+            <a href="mock-interview.html">Mock Interview</a>
+            <a href="improvement-tracker.html">Improvement Tracker</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero hero-centered">
+
+        <div class="hero-content">
+
+            <span class="tag">TRACK YOUR RESUME GROWTH</span>
+
+            <h1>
+                Improve Your Resume.<br>
+                <span>Measure Your Progress.</span>
+            </h1>
+
+            <p>
+                Compare two versions of your resume,
+                identify improvements and track your
+                ATS score progress.
+            </p>
+
+            <a href="#tracker-tool" class="primary-button">
+                Start Comparing →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Improvement Tracker -->
+    <section class="analyzer-section" id="tracker-tool">
+
+        <div class="section-heading">
+
+            <span class="tag">RESUME COMPARISON</span>
+
+            <h2>Compare Your Resume Versions</h2>
+
+            <p>
+                Upload your original and improved resumes
+                to understand how your resume has changed.
+            </p>
+
+        </div>
+
+
+        <div class="analyzer-container">
+
+            <div class="tracker-upload-grid">
+
+                <!-- Original Resume -->
+                <div class="tracker-upload-card">
+
+                    <h3>Original Resume</h3>
+
+                    <p>Upload your earlier resume version.</p>
+
+                    <input
+                        type="file"
+                        id="originalResume"
+                        accept=".pdf,application/pdf"
+                    >
+
+                    <p id="originalFileName">
+                        No file selected
+                    </p>
+
+                </div>
+
+
+                <!-- Improved Resume -->
+                <div class="tracker-upload-card">
+
+                    <h3>Improved Resume</h3>
+
+                    <p>Upload your updated resume version.</p>
+
+                    <input
+                        type="file"
+                        id="improvedResume"
+                        accept=".pdf,application/pdf"
+                    >
+
+                    <p id="improvedFileName">
+                        No file selected
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Compare Button -->
+            <div style="text-align:center; margin-top:35px;">
+
+                <button
+                    id="compareResumeButton"
+                    class="primary-button"
+                    type="button"
+                >
+                    Compare Resume Versions →
+                </button>
+
+                <p id="trackerMessage"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Comparison Results -->
+    <section class="features-section" id="comparisonResults">
+
+        <div class="section-heading">
+
+            <span class="tag">YOUR IMPROVEMENT REPORT</span>
+
+            <h2>Resume Progress Report</h2>
+
+            <p>
+                See the differences between your
+                original and improved resume.
+            </p>
+
+        </div>
+
+
+        <div class="analyzer-container">
+
+            <div id="scoreComparison">
+
+                <p>
+                    Upload both resume versions and
+                    click Compare to view your results.
+                </p>
+
+            </div>
+
+
+            <!-- Improvement Details -->
+            <div id="improvementDetails"></div>
+
+
+            <!-- Download Report -->
+            <div style="text-align:center; margin-top:30px;">
+
+                <button
+                    id="downloadImprovementReport"
+                    type="button"
+                >
+                    Download Improvement Report (PDF)
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Comparison History -->
+    <section class="features-section" id="tracker-history">
+
+        <div class="section-heading">
+
+            <span class="tag">YOUR PROGRESS HISTORY</span>
+
+            <h2>Previous Resume Comparisons</h2>
+
+            <p>
+                Revisit your previous resume improvement reports.
+            </p>
+
+        </div>
+
+        <div class="analyzer-container">
+
+            <div id="improvementHistory">
+
+                <p>No comparison history available yet.</p>
+
+            </div>
+
+            <button
+                id="clearImprovementHistory"
+                class="primary-button"
+                type="button"
+                style="margin-top:20px;"
+            >
+                Clear History
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <p>
+            Smart Resume Evaluation |
+            Interview Preparation |
+            Resume Improvement
+        </p>
+
+        <p>
+            © 2026 ResumeLens. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="improvement-tracker.js"></script>
+
+</body>
+</html>

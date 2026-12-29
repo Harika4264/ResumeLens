@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeLens | JD-Based Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#analyzer">JD Analyzer</a>
+            <a href="index.html#ats-checker">ATS Checker</a>
+            <a href="#analysis-history">History</a>
+            <a href="#features">Features</a>
+        </div>
+
+        <a href="#analyzer" class="nav-button">
+            Analyze Resume
+        </a>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero jd-hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">
+                JOB DESCRIPTION BASED ANALYSIS
+            </span>
+
+            <h1>
+                Match Your Resume<br>
+                <span>With Your Dream Job.</span>
+            </h1>
+
+            <p>
+                Compare your resume with a specific job description.
+                Discover matching skills, missing keywords and
+                opportunities to improve your application.
+            </p>
+
+            <a href="#analyzer" class="primary-button">
+                Start Resume Analysis →
+            </a>
+
+            <div class="hero-info">
+                <span>✓ Resume Matching</span>
+                <span>✓ Keyword Detection</span>
+                <span>✓ Skill Gap Analysis</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JD Resume Analyzer -->
+    <section class="analyzer-section" id="analyzer">
+
+        <div class="section-heading">
+
+            <span class="tag">
+                PERSONALIZED JOB MATCHING
+            </span>
+
+            <h2>Analyze Your Resume Against a Job</h2>
+
+            <p>
+                Upload your resume and paste the job description
+                to understand how closely your profile matches
+                the job requirements.
+            </p>
+
+        </div>
+
+        <div class="analyzer-container">
+
+            <!-- Resume Upload -->
+            <div class="upload-box">
+
+                <div class="upload-icon">↑</div>
+
+                <h3>Upload Your Resume</h3>
+
+                <p>Choose your resume in PDF format</p>
+
+                <input
+                    type="file"
+                    id="resumeFile"
+                    accept=".pdf,application/pdf"
+                    style="display:block !important; margin:20px auto; max-width:100%;"
+                >
+
+                <p id="fileName">No file selected</p>
+
+            </div>
+
+            <!-- Job Description -->
+            <div class="job-description">
+
+                <h3>Paste Job Description</h3>
+
+                <p>
+                    Copy the complete job description from the
+                    company careers page or job portal.
+                </p>
+
+                <textarea
+                    id="jobDescription"
+                    placeholder="Paste the job description here...
+
+Example:
+
+Job Role: Cybersecurity Analyst
+
+Required Skills:
+- Network Security
+- Vulnerability Assessment
+- Python
+- Wireshark
+- Linux
+
+Responsibilities:
+- Monitor network activity
+- Identify security vulnerabilities
+- Analyze security incidents"
+                ></textarea>
+
+                <button
+                    id="analyzeButton"
+                    class="primary-button"
+                    type="button"
+                >
+                    Analyze Resume →
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Analysis Results -->
+        <div id="results" class="results-section"></div>
+
+    </section>
+
+    <!-- JD Analysis History -->
+    <section class="features-section" id="analysis-history">
+
+        <div class="section-heading">
+
+            <span class="tag">
+                YOUR PREVIOUS ANALYSES
+            </span>
+
+            <h2>JD Analysis History</h2>
+
+            <p>
+                View your previous job-description-based resume
+                analyses and revisit your results.
+            </p>
+
+        </div>
+
+        <div class="analyzer-container">
+
+            <div id="jdHistoryList">
+
+                <p>
+                    Your previous JD analyses will appear here.
+                </p>
+
+            </div>
+
+            <button
+                id="clearJDHistoryButton"
+                class="primary-button"
+                type="button"
+                style="margin-top:20px;"
+            >
+                Clear JD History
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features-section" id="features">
+
+        <div class="section-heading">
+
+            <span class="tag">
+                SMART JOB MATCHING
+            </span>
+
+            <h2>Understand Your Job Match</h2>
+
+            <p>
+                Get useful insights before submitting your application.
+            </p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">📄</div>
+                <h3>Resume Analysis</h3>
+                <p>
+                    Extract and analyze the content of your
+                    uploaded PDF resume.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Keyword Matching</h3>
+                <p>
+                    Identify keywords and skills that appear
+                    in both your resume and the job description.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚠️</div>
+                <h3>Missing Skills</h3>
+                <p>
+                    Find important job-related skills
+                    that are not detected in your resume.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+                <h3>Improvement Suggestions</h3>
+                <p>
+                    Discover areas where you can improve
+                    your resume for a specific job.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ATS Checker Promotion -->
+    <section class="features-section">
+
+        <div class="section-heading">
+
+            <span class="tag">
+                CHECK YOUR RESUME FIRST
+            </span>
+
+            <h2>Is Your Resume ATS Ready?</h2>
+
+            <p>
+                Before comparing your resume with a job description,
+                evaluate its overall ATS readiness.
+            </p>
+
+            <a href="index.html" class="primary-button">
+                Go to ATS Checker →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <p>
+            Smart Resume Analysis | Built with HTML, CSS and JavaScript
+        </p>
+
+        <p>
+            © 2026 ResumeLens. All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <!-- JD Analyzer JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

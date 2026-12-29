@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeLens | InterviewReady</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#ats-checker">ATS Checker</a>
+            <a href="index.html#analysis-history">History</a>
+            <a href="analyzer.html">JD Analyzer</a>
+            <a href="interview.html">InterviewReady</a>
+        </div>
+
+        <a href="#interview-tool" class="nav-button">
+            Start Practicing
+        </a>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero hero-centered">
+
+        <div class="hero-content">
+
+            <span class="tag">YOUR PERSONAL INTERVIEW PREPARATION TOOL</span>
+
+            <h1>
+                Your Resume Is Ready.<br>
+                <span>Are You?</span>
+            </h1>
+
+            <p>
+                Prepare for interviews using questions based on
+                your resume, technical skills and projects.
+                Build confidence before your next interview.
+            </p>
+
+            <a href="#interview-tool" class="primary-button">
+                Prepare for Interview →
+            </a>
+
+            <div class="hero-info">
+                <span>✓ Technical Questions</span>
+                <span>✓ Project-Based Questions</span>
+                <span>✓ HR Preparation</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Interview Preparation Tool -->
+    <section class="analyzer-section" id="interview-tool">
+
+        <div class="section-heading">
+
+            <span class="tag">INTERVIEW PREPARATION</span>
+
+            <h2>Build Your Interview Practice Session</h2>
+
+            <p>
+                Upload your resume and select the type of
+                questions you want to practice.
+            </p>
+
+        </div>
+
+
+        <div class="analyzer-container">
+
+            <!-- Resume Upload -->
+            <div class="upload-box">
+
+                <div class="upload-icon">↑</div>
+
+                <h3>Upload Your Resume</h3>
+
+                <p>Choose your resume in PDF format</p>
+
+                <input
+                    type="file"
+                    id="interviewResume"
+                    accept=".pdf,application/pdf"
+                    style="display:block !important; margin:20px auto; max-width:100%;"
+                >
+
+                <p id="interviewFileName">No file selected</p>
+
+            </div>
+
+
+            <!-- Question Category -->
+            <div style="margin-top:30px;">
+
+                <h3>Select Interview Category</h3>
+
+                <p style="margin-bottom:20px;">
+                    Choose the questions you want to practice.
+                </p>
+
+                <div class="features-grid">
+
+                    <label class="feature-card">
+                        <input
+                            type="checkbox"
+                            name="questionCategory"
+                            value="technical"
+                            checked
+                        >
+
+                        <div class="feature-icon">💻</div>
+
+                        <h3>Technical Questions</h3>
+
+                        <p>
+                            Questions based on your technical
+                            skills and technologies.
+                        </p>
+                    </label>
+
+
+                    <label class="feature-card">
+                        <input
+                            type="checkbox"
+                            name="questionCategory"
+                            value="projects"
+                            checked
+                        >
+
+                        <div class="feature-icon">🚀</div>
+
+                        <h3>Project-Based Questions</h3>
+
+                        <p>
+                            Questions about your projects,
+                            implementation and challenges.
+                        </p>
+                    </label>
+
+
+                    <label class="feature-card">
+                        <input
+                            type="checkbox"
+                            name="questionCategory"
+                            value="hr"
+                            checked
+                        >
+
+                        <div class="feature-icon">🤝</div>
+
+                        <h3>HR Questions</h3>
+
+                        <p>
+                            Prepare for common fresher
+                            HR interview questions.
+                        </p>
+                    </label>
+
+
+                    <label class="feature-card">
+                        <input
+                            type="checkbox"
+                            name="questionCategory"
+                            value="scenario"
+                        >
+
+                        <div class="feature-icon">🧠</div>
+
+                        <h3>Scenario-Based Questions</h3>
+
+                        <p>
+                            Practice practical problem-solving
+                            and real-world situations.
+                        </p>
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- Difficulty -->
+            <div style="margin-top:30px;">
+
+                <h3>Select Difficulty Level</h3>
+
+                <select id="difficultyLevel" class="form-control"
+                    style="width:100%; padding:14px; margin-top:12px; border-radius:10px;">
+
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate" selected>Intermediate</option>
+                    <option value="advanced">Advanced</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Generate Button -->
+            <div style="text-align:center; margin-top:30px;">
+
+                <button
+                    id="generateInterviewButton"
+                    class="primary-button"
+                    type="button"
+                >
+                    Generate Interview Questions →
+                </button>
+
+                <p id="interviewMessage" style="margin-top:15px;"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Generated Questions -->
+    <section class="features-section" id="interviewResults">
+
+        <div class="section-heading">
+
+            <span class="tag">YOUR PRACTICE SESSION</span>
+
+            <h2>Interview Questions</h2>
+
+            <p>
+                Review the questions and prepare your answers.
+            </p>
+
+        </div>
+
+        <div class="analyzer-container">
+
+            <div id="questionList">
+                <p>
+                    Your personalized interview questions
+                    will appear here after analysis.
+                </p>
+            </div>
+
+            <div style="text-align:center; margin-top:25px;">
+
+                <button id="downloadQuestionsButton">
+                    Download Questions & Answers (PDF)
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Interview History -->
+    <section class="features-section" id="interview-history"></section>
+
+        <div class="section-heading">
+
+            <span class="tag">YOUR PROGRESS</span>
+
+            <h2>Interview Practice History</h2>
+
+            <p>
+                Revisit your previously generated practice sessions.
+            </p>
+
+        </div>
+
+        <div class="analyzer-container">
+
+            <div id="interviewHistory">
+                <p>No interview practice sessions yet.</p>
+            </div>
+
+            <button
+                id="clearInterviewHistory"
+                class="primary-button"
+                type="button"
+                style="margin-top:20px;"
+            >
+                Clear History
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            Resume<span>Lens</span>
+        </div>
+
+        <p>
+            Smart Resume Evaluation | Interview Preparation
+        </p>
+
+        <p>
+            © 2026 ResumeLens. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="interview.js"></script>
+
+</body>
+</html>

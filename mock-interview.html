@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeLens | Mock Interview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Resume<span>Lens</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#ats-checker">ATS Checker</a>
+            <a href="analyzer.html">JD Analyzer</a>
+            <a href="interview.html">InterviewReady</a>
+            <a href="mock-interview.html">Mock Interview</a>
+        </div>
+    </nav>
+
+    <section class="hero hero-centered">
+        <div class="hero-content">
+            <span class="tag">PRACTICE BEFORE YOUR BIG DAY</span>
+
+            <h1>
+                Test Your Skills.<br>
+                <span>Build Your Confidence.</span>
+            </h1>
+
+            <p>
+                Practice interview questions one at a time.
+                Write your answers, compare them with suggested
+                answers and track your progress.
+            </p>
+
+            <a href="#mock-tool" class="primary-button">
+                Start Mock Interview →
+            </a>
+        </div>
+    </section>
+
+    <section class="analyzer-section" id="mock-tool">
+
+        <div class="section-heading">
+            <span class="tag">MOCK INTERVIEW</span>
+            <h2>Your Practice Session</h2>
+            <p>Answer each question before viewing the suggested answer.</p>
+        </div>
+
+        <div class="analyzer-container">
+
+            <div id="mockSetup">
+
+                <h3>Configure Your Interview</h3>
+
+                <label for="mockCategory">Question Category</label>
+
+                <select id="mockCategory" class="form-control">
+                    <option value="technical">Technical</option>
+                    <option value="projects">Project-Based</option>
+                    <option value="hr">HR</option>
+                    <option value="scenario">Scenario-Based</option>
+                    <option value="mixed" selected>Mixed Interview</option>
+                </select>
+
+                <label for="mockDifficulty">Difficulty Level</label>
+
+                <select id="mockDifficulty" class="form-control">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate" selected>Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+
+                <label for="mockQuestionCount">Number of Questions</label>
+
+                <select id="mockQuestionCount" class="form-control">
+                    <option value="5">5 Questions</option>
+                    <option value="10" selected>10 Questions</option>
+                    <option value="15">15 Questions</option>
+                </select>
+
+                <button id="startMockButton" class="primary-button" type="button">
+                    Start Interview →
+                </button>
+
+                <p id="mockMessage"></p>
+
+            </div>
+
+            <div id="mockSession" style="display:none;">
+
+                <div class="mock-progress-info">
+                    <span id="mockQuestionNumber">Question 1 of 10</span>
+                    <span id="mockProgressPercent">0% Completed</span>
+                </div>
+
+                <div class="mock-progress-track">
+                    <div id="mockProgressBar"></div>
+                </div>
+
+                <div class="mock-question-card">
+
+                    <span class="tag" id="mockQuestionCategory">TECHNICAL</span>
+
+                    <h2 id="mockQuestionText">Your question will appear here.</h2>
+
+                    <label for="mockAnswer">Your Answer</label>
+
+                    <textarea
+                        id="mockAnswer"
+                        rows="7"
+                        placeholder="Type your answer here..."
+                    ></textarea>
+
+                    <button id="showSuggestedAnswer" type="button">
+                        Show Suggested Answer
+                    </button>
+
+                    <div id="suggestedAnswerBox" style="display:none;">
+                        <h3>Suggested Answer</h3>
+                        <p id="suggestedAnswerText"></p>
+                    </div>
+
+                    <div class="mock-navigation">
+                        <button id="previousQuestionButton" type="button">
+                            ← Previous
+                        </button>
+
+                        <button id="nextQuestionButton" class="primary-button" type="button">
+                            Save & Next →
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="mockSummary" style="display:none;">
+
+                <h2>Interview Practice Completed!</h2>
+
+                <p id="mockSummaryText"></p>
+
+                <div id="mockAnswerReview"></div>
+
+                <button id="restartMockButton" class="primary-button" type="button">
+                    Start Another Interview
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="logo">Resume<span>Lens</span></div>
+        <p>Smart Resume Evaluation | Interview Preparation</p>
+        <p>© 2026 ResumeLens. All rights reserved.</p>
+    </footer>
+
+    <script src="mock-interview.js"></script>
+
+</body>
+</html>
