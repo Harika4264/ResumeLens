@@ -41,6 +41,23 @@ ResumeLens is a web-based resume analysis and interview preparation platform des
 - Download improvement reports.
 - Access comparison history.
 
+## Project Screenshots
+
+### 1. ATS Resume Checker
+![ATS Resume Checker](screenshots/ats-checker.png)
+
+### 2. JD-Based Resume Analyzer
+![JD Resume Analyzer](screenshots/jd-analyzer.png)
+
+### 3. InterviewReady
+![InterviewReady](screenshots/interview-ready.png)
+
+### 4. Mock Interview
+![Mock Interview](screenshots/mock-interview.png)
+
+### 5. Resume Improvement Tracker
+![Resume Improvement Tracker](screenshots/improvement-tracker.png)
+
 ## Technologies Used
 
 - HTML5
